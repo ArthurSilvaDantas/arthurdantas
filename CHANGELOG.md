@@ -1,5 +1,25 @@
 # Changelog
 
+## [1.1.0](https://github.com/ArthurSilvaDantas/arthurdantas/compare/v1.0.1...v1.1.0) (2026-12-07)
+
+
+### Novidades
+
+* add icons for new skills ([b8f2676](https://github.com/ArthurSilvaDantas/arthurdantas/commit/b8f2676cd670e7353a0dd1d551663c3f6aa71db0))
+* update jarvis project card ([376ba51](https://github.com/ArthurSilvaDantas/arthurdantas/commit/376ba5153c9a3b12d33b6be7a60e50101c611138))
+
+
+### Correções
+
+* **deps:** bump minimatch ([#48](https://github.com/ArthurSilvaDantas/arthurdantas/issues/48)) ([e55284b](https://github.com/ArthurSilvaDantas/arthurdantas/commit/e55284bd2679f311152f4894b5ae04a531e2901a))
+* **deps:** bump the minor-and-patch group with 3 updates ([#47](https://github.com/ArthurSilvaDantas/arthurdantas/issues/47)) ([0f40216](https://github.com/ArthurSilvaDantas/arthurdantas/commit/0f402160733190041ebd58a6607092c2550bfebf))
+
+
+### Refatorações
+
+* regroup skills into five areas ([13a19e2](https://github.com/ArthurSilvaDantas/arthurdantas/commit/13a19e223c48c8faf7924a1fc30a7a11b5edd8e3))
+* skills ([693cac6](https://github.com/ArthurSilvaDantas/arthurdantas/commit/693cac6dd35d607780a4083a14fa165198ad9604))
+
 ## [1.0.1](https://github.com/ArthurSilvaDantas/arthurdantas/compare/v1.0.0...v1.0.1) (2026-11-21)
 
 
